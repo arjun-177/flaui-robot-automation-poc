@@ -1,0 +1,4 @@
+robotframework==7.3.2
+robotframework-flaui==4.0.0
+psutil==7.1.0
+keyboard==0.13.5
